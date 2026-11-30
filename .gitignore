@@ -1,0 +1,12 @@
+# Raw Kaggle data: ~126 MB, licensed CC BY-NC-SA. Download it (see README).
+data/raw/
+
+# Regenerated on every run; one row per customer
+outputs/rfm_customers.csv
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
